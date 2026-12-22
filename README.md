@@ -79,7 +79,7 @@ from whatever fits in a prompt.
 ### How it works
 
 <p align="center">
-  <img src="./assets/arch.png" width="100%" alt="Ix architecture" />
+  <img src="./docs-site/src/assets/arch.png" width="100%" alt="Ix architecture" />
 </p>
 
 `ix map` parses your repository with tree-sitter, extracts symbols, calls and
